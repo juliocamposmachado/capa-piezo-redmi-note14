@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capa Piezo Geradora — energia da vibração para o celular | Julio Cesar Campos Machado</title>
+<meta name="description" content="Capa de celular que colhe energia de vibração e som com fatias piezoelétricas PVDF na traseira inteira e devolve a energia ao aparelho pelo USB-C. Projeto de Julio Cesar Campos Machado.">
+<style>
+  :root{--bg:#0e1420;--card:#16233a;--line:#24405f;--txt:#eaf2fb;--mut:#9fb3c8;--gold:#ffd54a;--blue:#4da3ff;--green:#7ee787}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55}
+  .wrap{max-width:980px;margin:0 auto;padding:24px 18px 60px}
+  header{text-align:center;padding:38px 10px 8px}
+  .kicker{color:var(--gold);letter-spacing:.18em;font-size:13px;font-weight:700;text-transform:uppercase}
+  h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:10px 0}
+  h1 span{color:var(--gold)}
+  .sub{color:var(--mut);max-width:680px;margin:0 auto;font-size:17px}
+  .author{margin-top:14px;color:var(--txt);font-size:15px}
+  .author b{color:var(--gold)}
+  .hero{margin:26px auto;max-width:420px}
+  .hero img{width:100%;border-radius:18px;border:1px solid var(--line)}
+  .hero figcaption{color:var(--mut);font-size:13px;text-align:center;margin-top:8px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+  h2{font-size:22px;margin-bottom:12px;color:var(--gold)}
+  h3{font-size:17px;margin:14px 0 6px;color:var(--blue)}
+  p{color:#d7e5f4;margin:8px 0}
+  ul{margin:8px 0 8px 20px;color:#d7e5f4}
+  li{margin:5px 0}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:12px}
+  .step{background:#0e1a2c;border:1px solid var(--line);border-radius:12px;padding:14px}
+  .step .n{font-size:22px;font-weight:800;color:var(--gold)}
+  .step p{font-size:14px}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+  th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left}
+  th{color:var(--gold);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+  td.p{white-space:nowrap;font-weight:700;color:var(--green)}
+  .total{font-size:18px;font-weight:800;color:var(--gold)}
+  .drawing img{width:100%;border-radius:12px;border:1px solid var(--line)}
+  .pitch{background:linear-gradient(160deg,#1a2c4a,#122036);border-color:var(--gold)}
+  .cta{display:inline-block;background:var(--gold);color:#141414;font-weight:800;padding:13px 22px;border-radius:12px;text-decoration:none;margin:10px 8px 0 0}
+  .cta.alt{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+  .note{color:var(--mut);font-size:13px}
+  footer{text-align:center;color:var(--mut);font-size:13px;margin-top:30px}
+  a{color:var(--blue)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Projeto de inovação · Energia ambiente</div>
+  <h1>Capa Piezo Geradora<br><span>o celular que colhe a própria energia</span></h1>
+  <p class="sub">Uma capa que transforma vibração, movimento e som em eletricidade usando fatias piezoelétricas na traseira inteira do aparelho — e devolve essa energia ao celular pelo USB-C, sem abrir o aparelho e sem perder a garantia.</p>
+  <p class="author">Projeto de <b>Julio Cesar Campos Machado</b> · Rádio Tatuapé FM · Like Look Solutions</p>
+</header>
+
+<figure class="hero">
+  <img src="imagens/render-capa-piezo.webp" alt="Render da capa piezo no Redmi Note 14">
+  <figcaption>Conceito da capa piezo aplicada ao Redmi Note 14 — 7 fatias PVDF douradas sob capa transparente.</figcaption>
+</figure>
+
+<section>
+  <h2>O problema</h2>
+  <p>Todo celular passa o dia vibrando: no bolso, no carro, na moto, sobre a mesa com música tocando. Essa energia mecânica é desperdiçada — enquanto a bateria, o item mais criticado de qualquer aparelho, esvazia. Capas de celular hoje só protegem. <b>Esta capa também gera.</b></p>
+</section>
+
+<section>
+  <h2>Como funciona</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><p><b>7 fatias PVDF</b> de 11 mm cobrem a traseira inteira (≈ 85 cm²), com recorte só do módulo de câmera.</p></div>
+    <div class="step"><div class="n">2</div><p>Cada fatia gera corrente alternada com <b>vibração, movimento e som</b>.</p></div>
+    <div class="step"><div class="n">3</div><p><b>Retificação por fatia</b> — o segredo do arranjo: sem isso, fatias em fases diferentes se cancelam.</p></div>
+    <div class="step"><div class="n">4</div><p>Chip <b>LTC3588-1</b> (colheita com MPPT) + supercapacitor guardam a energia.</p></div>
+    <div class="step"><div class="n">5</div><p>Boost 5 V injeta no <b>USB-C do próprio celular</b> — trickle charge contínuo.</p></div>
+  </div>
+  <h3>Engenharia honesta</h3>
+  <table>
+    <tr><th>Situação</th><th>Potência colhida</th><th>Efeito</th></tr>
+    <tr><td>Música/voz no ambiente</td><td>≈ 4 µW</td><td>LED, sensores</td></tr>
+    <tr><td>Bolso, caminhando</td><td>≈ 0,25 mW</td><td>~1% do standby</td></tr>
+    <tr><td>Vibração forte (carro/moto)</td><td>≈ 8 mW</td><td>~25% do standby</td></tr>
+  </table>
+  <p>Não prometemos milagre: o piezo <b>estica o standby, alimenta sensores e serve de emergência</b> — e cada miliwatt colhido é um miliwatt que não sai da bateria. O protótipo mede os valores reais.</p>
+</section>
+
+<section class="drawing">
+  <h2>O desenho técnico</h2>
+  <img src="imagens/desenho-piezo-redmi-note14.png" alt="Desenho técnico da capa piezo">
+  <p class="note">Base: Redmi Note 14 (163,25 × 76,55 × 8,16 mm). Com a capa: ≈ 9,7 mm e +18 g. O arranjo se adapta a qualquer modelo.</p>
+</section>
+
+<section>
+  <h2>Peças do protótipo</h2>
+  <table>
+    <tr><th>Peça</th><th>Função</th><th>Preço (BR)</th></tr>
+    <tr><td>Capa TPU transparente (Redmi Note 14)</td><td>base da capa geradora</td><td class="p">R$ 10,99</td></tr>
+    <tr><td>Módulo step-up MT3608</td><td>boost para 5 V</td><td class="p">R$ 12,39</td></tr>
+    <tr><td>Conector USB-C macho</td><td>injeção no celular</td><td class="p">R$ 10,90</td></tr>
+    <tr><td>Placa perfurada 5×7 cm</td><td>montagem do circuito</td><td class="p">R$ 5,00</td></tr>
+    <tr><td>Multímetro digital</td><td>medição do protótipo</td><td class="p">R$ 23,98</td></tr>
+    <tr><td>Elementos piezo (fatias PVDF / discos PZT)</td><td>geração</td><td class="p">em levantamento</td></tr>
+    <tr><td>LTC3588-1 + supercapacitor 1 F + diodos Schottky</td><td>colheita e retificação</td><td class="p">em levantamento</td></tr>
+  </table>
+  <p>Subtotal confirmado: <span class="total">R$ 63,26</span> · custo total estimado do protótipo: <span class="total">R$ 180–350</span> em peças de varejo. Em escala industrial, o custo por unidade cai drasticamente.</p>
+</section>
+
+<section class="pitch">
+  <h2>Para fabricantes de celulares e acessórios</h2>
+  <p>Esta página é o cartão de visita de uma ideia pronta para licenciamento e desenvolvimento conjunto:</p>
+  <ul>
+    <li><b>Diferencial de prateleira:</b> a primeira capa que gera energia — argumento de venda imediato em qualquer caixa.</li>
+    <li><b>Sem redesenhar o aparelho:</b> funciona como acessório, via USB-C, em modelos existentes.</li>
+    <li><b>Caminho para integração:</b> o mesmo arranjo de fatias pode migrar para dentro da traseira do aparelho na fábrica, com área e rendimento maiores.</li>
+    <li><b>Sustentabilidade real:</b> energia ambiente colhida, medida e comprovável — não marketing vazio.</li>
+    <li><b>Engenharia aberta neste repositório:</b> desenho, circuito e números já publicados para avaliação técnica.</li>
+  </ul>
+  <p>Interesse em licenciar, co-desenvolver ou testar o protótipo? Fale com o autor:</p>
+  <a class="cta" href="https://github.com/juliocamposmachado/capa-piezo-redmi-note14">Repositório do projeto</a>
+  <a class="cta alt" href="mailto:juliocamposmachado@gmail.com">juliocamposmachado@gmail.com</a>
+</section>
+
+<section>
+  <h2>Registro e autoria</h2>
+  <p>Projeto concebido e publicado por <b>Julio Cesar Campos Machado</b> em 18 de dezembro de 2026, com registro público datado neste repositório. O processo de proteção no INPI (modelo de utilidade) está em preparação — fabricantes interessados em licenciamento têm prioridade de negociação.</p>
+  <p class="note">Origem: o projeto nasceu do experimento de captação de energia do som do quarto (a "Lâmpada Virtual") e da pergunta — e se a traseira inteira do celular fosse o captador?</p>
+</section>
+
+<footer>
+  © 2026 Julio Cesar Campos Machado · Rádio Tatuapé FM · Like Look Solutions<br>
+  Projeto aberto para estudo e reprodução com crédito. Valores de potência são estimativas de literatura PVDF até a medição do protótipo.
+</footer>
+</div>
+</body>
+</html>

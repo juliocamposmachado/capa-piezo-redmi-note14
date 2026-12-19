@@ -287,6 +287,20 @@
 </section>
 
 <section>
+  <h2>Onde melhoramos — <b>as tecnologias novas das Capas</b></h2>
+  <p>As pesquisas e conceitos anteriores pararam no laboratório. As Capas juntam as tecnologias que fazem a colheita sair do papel:</p>
+  <table>
+    <tr><th>Limitação do estado da arte</th><th>Nossa tecnologia</th><th>O que muda na prática</th></tr>
+    <tr><td>Fatias piezo ligadas juntas se cancelam (fases diferentes)</td><td><b>Retificação por fatia</b>: cada tira PVDF tem sua ponte de diodos</td><td>Nenhuma energia se perde por cancelamento; as 7 tiras somam no barramento</td></tr>
+    <tr><td>Colheita sem casamento de impedância desperdiça o pouco que gera</td><td><b>MPPT dedicado (LTC3588-1)</b> rastreia o ponto de máxima potência</td><td>Extrai o máximo de cada vibração, mesmo em microwatts</td></tr>
+    <tr><td>Supercapacitor cilíndrico obriga capa grossa (~12 mm)</td><td><b>Supercapacitor prismático achatado de 2,2 mm</b> (Rev. B)</td><td>Capa de ≈ 8,3 mm com a mesma energia guardada (~5,5 J)</td></tr>
+    <tr><td>Capas solares só funcionam com sol direto</td><td><b>Híbrida piezo + solar</b> com prioridade automática de fonte</td><td>Colhe no bolso (movimento), na mesa (luz) e no cômodo (campo)</td></tr>
+    <tr><td>Piezo sozinho gera microwatts–miliwatts</td><td><b>Capa 3 receptora do campo do cômodo</b> (bobina Ø 60 mm, 6,78 MHz)</td><td>8–12 W a 1 m do transmissor: carga de verdade em casa</td></tr>
+    <tr><td>Conceitos prometem "carregar andando" sem medir</td><td><b>Orçamento de potência honesto</b> publicado (µW a mW no piezo)</td><td>Produto crível para fabricante licenciar: números que se sustentam em bancada</td></tr>
+    <tr><td>Placas de conceito não têm desenho registrável</td><td><b>Desenho técnico completo</b> (layout, esquemático, hashes SHA-256)</td><td>Anterioridade provada e base para o depósito no INPI</td></tr>
+  </table>
+  <p>Resumo: pegamos o que a pesquisa provou (PVDF colhe vibração) e adicionamos a eletrônica que faltava — retificação por fatia, MPPT, tanque achatado e o campo do cômodo — transformando um artigo científico em produto fabricável.</p>
+
   <h2>Concorrentes — <b>alguém já vende isso?</b></h2>
   <p>Pesquisa feita em 19/12/2026: <b>não existe capa de celular piezoelétrica comercial à venda</b>. O que existe:</p>
   <table>

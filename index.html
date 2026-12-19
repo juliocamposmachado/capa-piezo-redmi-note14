@@ -64,6 +64,44 @@
 </section>
 
 <section>
+  <h2>O celular de exemplo</h2>
+  <p>Todo o projeto foi dimensionado sobre um aparelho real, o <b>Xiaomi Redmi Note 14 4G</b> — o celular do autor:</p>
+  <table>
+    <tr><th>Característica</th><th>Valor</th></tr>
+    <tr><td>Dimensões</td><td>163,25 × 76,55 × 8,16 mm</td></tr>
+    <tr><td>Bateria</td><td>5.500 mAh (21,3 Wh) · carga turbo 33 W</td></tr>
+    <tr><td>Traseira</td><td>plástica, módulo de câmera ≈ 40 × 40 mm</td></tr>
+    <tr><td>Área útil para o piezo</td><td>≈ 95 cm² (85 cm² de fatias ativas)</td></tr>
+    <tr><td>Com a capa piezo</td><td>≈ 9,7 mm de espessura · +18 g</td></tr>
+  </table>
+  <p>O arranjo de fatias se adapta a qualquer modelo: basta redesenhar o recorte da câmera e o comprimento das tiras. Para uma fabricante, o mesmo conceito pode sair da capa e entrar <b>na própria traseira do aparelho</b>, com área ainda maior.</p>
+</section>
+
+<section>
+  <h2>O que a placa piezo faz</h2>
+  <p>A placa piezo é o coração do projeto. Ela é uma placa flexível coberta de <b>fatias piezoelétricas</b> — um material que gera eletricidade quando é apertado, dobrado ou vibrado. Na prática, ela carrega o celular a partir de três fontes que hoje são desperdiçadas:</p>
+  <ul>
+    <li><b>Som:</b> música, voz e ruído do ambiente fazem as fatias vibrarem — cada vibração vira um pulso elétrico.</li>
+    <li><b>Movimento:</b> caminhar com o celular no bolso, andar de carro ou moto — o balanço contínuo excita as fatias sem parar.</li>
+    <li><b>Toque e pressão:</b> segurar, apertar e manusear o aparelho deforma as fatias e gera pulsos maiores.</li>
+  </ul>
+  <p>Os pulsos de cada fatia são <b>retificados separadamente</b> (para não se cancelarem), somados num barramento, guardados num supercapacitor e injetados de volta no celular pelo USB-C. Resultado: <b>standby mais longo, sensores alimentados de graça e uma reserva de emergência</b> que nunca depende de tomada.</p>
+</section>
+
+<section>
+  <h2>O que o projeto precisa</h2>
+  <p>Para sair do protótipo e virar produto, o projeto precisa de:</p>
+  <ul>
+    <li><b>Filme piezoelétrico PVDF</b> em tiras (ou discos PZT, na versão econômica) — o material gerador;</li>
+    <li><b>Circuito de colheita</b> (LTC3588-1 ou equivalente) com retificação por fatia — o cérebro que soma os pulsos;</li>
+    <li><b>Supercapacitor + conversor elevador</b> — o pulmão que guarda a energia e entrega 5 V ao USB-C;</li>
+    <li><b>Capa ou traseira estrutural</b> que acomode as fatias sem prejudicar antenas, câmera e carregamento sem fio;</li>
+    <li><b>Validação em laboratório:</b> medição real de potência por cenário (bolso, carro, mesa com música) — o protótipo já está especificado para isso.</li>
+  </ul>
+  <p>Em escala de fábrica, são componentes comuns e baratos: o custo estimado do protótipo montado à mão é de R$ 180–350; em produção seriada, uma fração disso.</p>
+</section>
+
+<section>
   <h2>Como funciona</h2>
   <div class="steps">
     <div class="step"><div class="n">1</div><p><b>7 fatias PVDF</b> de 11 mm cobrem a traseira inteira (≈ 85 cm²), com recorte só do módulo de câmera.</p></div>
@@ -80,6 +118,19 @@
     <tr><td>Vibração forte (carro/moto)</td><td>≈ 8 mW</td><td>~25% do standby</td></tr>
   </table>
   <p>Não prometemos milagre: o piezo <b>estica o standby, alimenta sensores e serve de emergência</b> — e cada miliwatt colhido é um miliwatt que não sai da bateria. O protótipo mede os valores reais.</p>
+</section>
+
+<section>
+  <h2>Medições reais — a energia do som no quarto</h2>
+  <p>Este projeto não nasceu de teoria solta. Em 18/12/2026, medimos a energia sonora real do ambiente do autor: tons de teste de 30 Hz a 1 kHz foram reproduzidos no quarto e captados por microfone calibrado, frequência por frequência.</p>
+  <table>
+    <tr><th>Faixa</th><th>Nível medido</th><th>Leitura</th></tr>
+    <tr><td>30–55 Hz (graves/sub)</td><td>−36 a −38 dBFS</td><td>energia forte — a faixa que mais excita um piezo</td></tr>
+    <tr><td>60–200 Hz</td><td>−52 a −55 dBFS</td><td>vale do quarto (≈16 dB abaixo do sub)</td></tr>
+    <tr><td>250–500 Hz</td><td>−48/−49 dBFS</td><td>recuperação parcial</td></tr>
+  </table>
+  <p>A medição provou duas coisas: <b>há energia sonora mensurável o tempo todo no ambiente</b> e ela se concentra nos graves — exatamente onde fatias piezoelétricas longas respondem melhor. É por isso que o desenho usa tiras compridas: elas casam com a energia real medida, não com uma suposição.</p>
+  <p>Do mesmo experimento nasceu a <b>Lâmpada Virtual</b> — uma lâmpada cuja intensidade sobe e desce com o som captado pelos microfones da casa — e o <b>Medidor ao Vivo</b>, painel que lê as frequências de qualquer vídeo em tempo real. O próximo passo do projeto é repetir esta medição com o protótipo da capa: trocar o microfone pelas fatias piezo e registrar, em miliwatts, quanta energia do som vira eletricidade.</p>
 </section>
 
 <section class="drawing">

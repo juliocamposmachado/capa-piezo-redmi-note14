@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="940" viewBox="0 0 1240 940">
+<rect width="100%" height="100%" fill="#0e1420"/>
+<text x="40" y="45" fill="#fff" font-family="sans-serif" font-size="26" font-weight="bold">CAPA PIEZO — REDMI NOTE 14 (o seu Xiaomi)</text>
+<text x="40" y="72" fill="#9fb3c8" font-family="sans-serif" font-size="15">163,25 × 76,55 × 8,16 mm · bateria 5.500 mAh · fatias PVDF na traseira inteira, recorte só da câmera</text>
+<rect x="90" y="110" width="300" height="640" rx="30" fill="#1b2a3f" stroke="#4da3ff" stroke-width="3"/>
+<rect x="100" y="120" width="157" height="157" rx="22" fill="#0a0f18" stroke="#7f95ad" stroke-width="2"/>
+<circle cx="128" cy="148" r="20" fill="#22344d" stroke="#9fc2e8" stroke-width="2"/><circle cx="128" cy="148" r="8" fill="#0a0f18"/>
+<circle cx="128" cy="206" r="20" fill="#22344d" stroke="#9fc2e8" stroke-width="2"/><circle cx="128" cy="206" r="8" fill="#0a0f18"/>
+<circle cx="186" cy="177" r="20" fill="#22344d" stroke="#9fc2e8" stroke-width="2"/><circle cx="186" cy="177" r="8" fill="#0a0f18"/>
+<text x="100" y="288.8" fill="#9fb3c8" font-family="sans-serif" font-size="11">módulo câmera 40×40 (recorte)</text>
+<rect x="100" y="283" width="43" height="455" rx="4" fill="#ffd54a" fill-opacity="0.9" stroke="#8a6d00"/>
+<rect x="148" y="283" width="43" height="455" rx="4" fill="#ffb300" fill-opacity="0.9" stroke="#8a6d00"/>
+<rect x="196" y="283" width="43" height="455" rx="4" fill="#ffd54a" fill-opacity="0.9" stroke="#8a6d00"/>
+<rect x="243" y="283" width="43" height="455" rx="4" fill="#ffb300" fill-opacity="0.9" stroke="#8a6d00"/>
+<rect x="291" y="283" width="43" height="455" rx="4" fill="#ffd54a" fill-opacity="0.9" stroke="#8a6d00"/>
+<rect x="265" y="120" width="43" height="157" rx="4" fill="#ffb300" fill-opacity="0.9" stroke="#8a6d00"/>
+<rect x="313" y="120" width="43" height="157" rx="4" fill="#ffd54a" fill-opacity="0.9" stroke="#8a6d00"/>
+<text x="90" y="779.9399999999999" fill="#fff" font-family="sans-serif" font-size="15">Traseira do seu Redmi — 7 fatias PVDF de 11 mm</text>
+<text x="90" y="801.9399999999999" fill="#9fb3c8" font-family="sans-serif" font-size="12">área ativa ≈ 85 cm² de 95 cm² úteis · cada fatia com retificação própria</text>
+<line x1="90" y1="96" x2="390" y2="96" stroke="#7f95ad"/><text x="216.03799999999998" y="90" fill="#cfe3f5" font-family="sans-serif" font-size="13">76,55 mm</text>
+<text x="74" y="429.96999999999997" fill="#cfe3f5" font-family="sans-serif" font-size="13" transform="rotate(-90 74 429.96999999999997)">163,25 mm</text>
+<text x="500" y="128" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">Corte lateral — a capa sobre o seu celular</text>
+<rect x="500" y="140" width="300" height="24" fill="#22344d" stroke="#0e1420"/>
+<text x="810" y="156.0" fill="#cfe3f5" font-family="sans-serif" font-size="13">Traseira plástica do Redmi Note 14</text>
+<rect x="500" y="166" width="300" height="10" fill="#33506e" stroke="#0e1420"/>
+<text x="810" y="175.0" fill="#cfe3f5" font-family="sans-serif" font-size="13">Adesivo acústico 0,2 mm</text>
+<rect x="500" y="178" width="300" height="14" fill="#ffd54a" stroke="#0e1420"/>
+<text x="810" y="189.0" fill="#cfe3f5" font-family="sans-serif" font-size="13">Fatias PVDF 28 µm + eletrodos de prata</text>
+<rect x="500" y="194" width="300" height="9" fill="#b87333" stroke="#0e1420"/>
+<text x="810" y="202.5" fill="#cfe3f5" font-family="sans-serif" font-size="13">Blindagem EMI (malha de cobre)</text>
+<rect x="500" y="205" width="300" height="12" fill="#2e7d32" stroke="#0e1420"/>
+<text x="810" y="215.0" fill="#cfe3f5" font-family="sans-serif" font-size="13">FPC flexível — 1 par de trilhas por fatia</text>
+<rect x="500" y="219" width="300" height="20" fill="#37474f" stroke="#0e1420"/>
+<text x="810" y="233.0" fill="#cfe3f5" font-family="sans-serif" font-size="13">Capa TPU 1,0 mm (proteção)</text>
+<text x="500" y="261" fill="#9fb3c8" font-family="sans-serif" font-size="12">espessura final: 8,16 + ≈1,5 = ≈ 9,7 mm · peso extra ≈ 18 g</text>
+<text x="500" y="388" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">Circuito (dentro da capa, na base)</text>
+<rect x="500" y="400" width="100" height="72" rx="8" fill="#ffd54a" fill-opacity="0.22" stroke="#ffd54a" stroke-width="2"/>
+<text x="550.0" y="430" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">7 fatias</text>
+<text x="550.0" y="448" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">AC</text>
+<text x="602" y="442" fill="#cfe3f5" font-family="sans-serif" font-size="16">›</text>
+<rect x="613" y="400" width="100" height="72" rx="8" fill="#4da3ff" fill-opacity="0.22" stroke="#4da3ff" stroke-width="2"/>
+<text x="663.0" y="430" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">Ponte por</text>
+<text x="663.0" y="448" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">fatia</text>
+<text x="715" y="442" fill="#cfe3f5" font-family="sans-serif" font-size="16">›</text>
+<rect x="726" y="400" width="100" height="72" rx="8" fill="#7ee787" fill-opacity="0.22" stroke="#7ee787" stroke-width="2"/>
+<text x="776.0" y="430" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">Barramento</text>
+<text x="776.0" y="448" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">DC</text>
+<text x="828" y="442" fill="#cfe3f5" font-family="sans-serif" font-size="16">›</text>
+<rect x="839" y="400" width="100" height="72" rx="8" fill="#ff9e64" fill-opacity="0.22" stroke="#ff9e64" stroke-width="2"/>
+<text x="889.0" y="430" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">LTC3588-1</text>
+<text x="889.0" y="448" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">MPPT</text>
+<text x="941" y="442" fill="#cfe3f5" font-family="sans-serif" font-size="16">›</text>
+<rect x="952" y="400" width="100" height="72" rx="8" fill="#c792ea" fill-opacity="0.22" stroke="#c792ea" stroke-width="2"/>
+<text x="1002.0" y="430" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">Supercap</text>
+<text x="1002.0" y="448" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">1 F</text>
+<text x="1054" y="442" fill="#cfe3f5" font-family="sans-serif" font-size="16">›</text>
+<rect x="1065" y="400" width="100" height="72" rx="8" fill="#4dd0e1" fill-opacity="0.22" stroke="#4dd0e1" stroke-width="2"/>
+<text x="1115.0" y="430" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">Boost 5 V</text>
+<text x="1115.0" y="448" fill="#fff" font-family="sans-serif" font-size="12" text-anchor="middle">→ USB-C</text>
+<text x="500" y="498" fill="#9fb3c8" font-family="sans-serif" font-size="12">o boost injeta no USB-C do próprio Redmi — sem abrir o celular, sem garantia perdida</text>
+<text x="500" y="580" fill="#fff" font-family="sans-serif" font-size="17" font-weight="bold">No SEU Redmi Note 14 (bateria 21,3 Wh)</text>
+<text x="500" y="606" fill="#ffd54a" font-family="sans-serif" font-size="13">Música/voz no ambiente:</text>
+<text x="820" y="606" fill="#cfe3f5" font-family="sans-serif" font-size="13">≈ 4 µW — só LED/sensor</text>
+<text x="500" y="629" fill="#ffd54a" font-family="sans-serif" font-size="13">Bolso, caminhando:</text>
+<text x="820" y="629" fill="#cfe3f5" font-family="sans-serif" font-size="13">≈ 0,25 mW — ~1% do standby</text>
+<text x="500" y="652" fill="#ffd54a" font-family="sans-serif" font-size="13">Vibração forte (carro, moto):</text>
+<text x="820" y="652" fill="#cfe3f5" font-family="sans-serif" font-size="13">≈ 8 mW — ~25% do standby</text>
+<text x="500" y="675" fill="#ffd54a" font-family="sans-serif" font-size="13">Carga completa só com piezo:</text>
+<text x="820" y="675" fill="#cfe3f5" font-family="sans-serif" font-size="13">não é o uso — é complemento</text>
+<text x="500" y="698" fill="#ffd54a" font-family="sans-serif" font-size="13">Ganho real:</text>
+<text x="820" y="698" fill="#cfe3f5" font-family="sans-serif" font-size="13">standby mais longo + emergência</text>
+<text x="500" y="721" fill="#ffd54a" font-family="sans-serif" font-size="13">Custo estimado do protótipo:</text>
+<text x="820" y="721" fill="#cfe3f5" font-family="sans-serif" font-size="13">R$ 180–350 em peças</text>
+<text x="40" y="915" fill="#7f95ad" font-family="sans-serif" font-size="12">Projeto: Julio Cesar Campos Machado + Muse · medidas oficiais Xiaomi (mi.com) · potências estimadas de literatura PVDF — protótipo mede o valor real</text>
+</svg>

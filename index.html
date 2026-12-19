@@ -157,6 +157,23 @@
   <p>Protótipo completo: <span class="total">R$ 159,93</span> na rota econômica (discos PZT) ou <span class="total">≈ R$ 309,64</span> na rota PVDF — preços reais de varejo brasileiro, levantados em 18/12/2026. Em escala industrial, com filme PVDF em rolo e circuito integrado à capa, o custo por unidade cai drasticamente. Lista completa com links no arquivo PECAS.md do repositório.</p>
 </section>
 
+<section class="drawing">
+  <h2>Capa 2 — Híbrida Piezo + Solar</h2>
+  <p>A segunda capa da linha soma uma segunda fonte: <b>tiras solares flexíveis intercaladas entre as fatias piezo</b>. O piezo colhe vibração e som o tempo todo; o solar carrega de verdade quando há luz. Duas fontes, um barramento — energia em 100% do tempo de uso.</p>
+  <img src="imagens/render-capa2-hibrida.webp" alt="Render da Capa 2 híbrida" style="width:100%;border-radius:12px;border:1px solid var(--line)">
+  <img src="imagens/desenho-capa2-hibrida.png" alt="Desenho técnico da Capa 2 híbrida" style="width:100%;border-radius:12px;border:1px solid var(--line);margin-top:12px">
+  <h3>Desempenho da Capa 2</h3>
+  <table>
+    <tr><th>Situação</th><th>Solar</th><th>Piezo</th><th>Total</th></tr>
+    <tr><td>Sol pleno (meio-dia)</td><td>≈ 990 mW</td><td>até 8 mW</td><td class="p">≈ 1 W</td></tr>
+    <tr><td>Sol da manhã/tarde</td><td>≈ 495 mW</td><td>até 8 mW</td><td class="p">≈ 0,5 W</td></tr>
+    <tr><td>Dia nublado</td><td>≈ 148 mW</td><td>até 8 mW</td><td class="p">≈ 0,15 W</td></tr>
+    <tr><td>Bolso / noite</td><td>0</td><td>0,1–8 mW</td><td class="p">gotejo piezo</td></tr>
+  </table>
+  <p>1 hora de sol pleno ≈ <b>4,6% da bateria</b>; carga completa em ≈ 21 h de sol acumulado. O solar entrega ≈ 120× a energia do piezo em sol pleno — é ele que transforma a capa em carregador de verdade, e o piezo garante que nunca zere. Cada fonte tem seu próprio MPPT (LTC3588-1 no piezo, BQ25570/CN3791 no solar), somando num barramento com supercapacitor e bateria fina de reserva.</p>
+  <p><b>Preço sugerido da Capa 2:</b> pré-lançamento <span class="total">US$ 59 · R$ 299</span> · lançamento US$ 79 · R$ 399. Custo industrial estimado ≈ US$ 17/unidade; no cenário moderado (2% da base Xiaomi), ≈ <b>US$ 61 milhões</b> de lucro bruto por ano para a fabricante. Engenharia completa em <code>ENGENHARIA-CAPA2.md</code> no repositório.</p>
+</section>
+
 <section>
   <h2>Preço de pré-lançamento mundial</h2>
   <p>Preço sugerido para o lançamento mundial da capa, calculado sobre o custo industrial estimado (filme PVDF em rolo, circuito integrado, supercapacitor e capa estrutural):</p>

@@ -247,6 +247,27 @@
 </section>
 
 <section>
+  <h2>A placa — desenho técnico completo, componente a componente</h2>
+  <p>A placa principal da Capa Piezo mede <b>60 × 40 mm</b> (FR4, 2 camadas, 1,0 mm). Abaixo, o protótipo montado com cada componente numerado e explicado — desenho publicado para registro de autoria. Os arquivos de fabricação (Gerber) ficam sob guarda do autor: o desenho prova a origem sem entregar a matriz de produção.</p>
+  <img src="imagens/placa-anotada.jpg" alt="Placa principal da Capa Piezo montada, com componentes numerados">
+  <table>
+    <tr><th>#</th><th>Componente</th><th>O que faz</th></tr>
+    <tr><td><b>1</b></td><td><b>Pads P1–P7</b> (ilhas douradas)</td><td>Onde soldam as 7 fatias de filme piezoelétrico PVDF que geram tensão com som e vibração. Douradas para não oxidar dentro da capa.</td></tr>
+    <tr><td><b>2</b></td><td><b>Pontes D1–D7</b> (diodos Schottky 1N5819)</td><td>Cada fatia tem sua própria ponte retificadora — o diferencial do projeto: fatias fora de fase não roubam energia uma da outra. Schottky pela queda baixa (~0,3 V).</td></tr>
+    <tr><td><b>3</b></td><td><b>U1 — LTC3588-1</b></td><td>O cérebro: rastreia o ponto de máxima potência (MPPT), acumula energia e regula a saída. Sem ele, a colheita se perderia em descasamento.</td></tr>
+    <tr><td><b>4</b></td><td><b>C1 — Supercapacitor 1 F</b></td><td>O tanque: guarda a energia gota a gota (~5,4 J) até haver o suficiente para entregar carga útil ao celular.</td></tr>
+    <tr><td><b>5</b></td><td><b>U2 — Boost MT3608</b></td><td>Eleva os 2,5–3,3 V do supercapacitor para os 5 V que o USB-C do celular exige. Só liga no limiar certo, comandado pelo U1.</td></tr>
+    <tr><td><b>6</b></td><td><b>J1 — USB-C macho</b></td><td>A saída: pluga direto na porta do celular e entrega 5 V regulados.</td></tr>
+    <tr><td><b>7</b></td><td><b>Barramento DC + serigrafia</b></td><td>Trilha larga que soma as 7 pontes. A serigrafia (nome, revisão, dimensões) é a impressão digital visual da placa contra cópias.</td></tr>
+    <tr><td><b>8</b></td><td><b>Plano de terra + furos M3</b></td><td>Blinda contra o ruído de RF do próprio celular e prende a placa ao chassi da capa.</td></tr>
+  </table>
+  <img src="imagens/placa-layout.png" alt="Layout técnico da placa principal, vista superior">
+  <img src="imagens/placa-esquematico.png" alt="Esquemático elétrico da placa principal">
+  <p>Especificações: trilhas de sinal 0,25 mm · barramento DC 1,5 mm · vias Ø 0,3/0,6 mm · 4 furos M3 · pontos de teste TP1 (barramento), TP2 (3,3 V), TP3 (5 V). Lista completa de componentes, ordem de soldagem e teste de bancada no documento <b>PLACA.md</b> do repositório.</p>
+  <p><b>Proteção anticópia:</b> desenhos publicados com data (19/12/2026) e hashes SHA-256 registrados no repositório; qualquer placa com este arranjo de componentes, trilhas e serigrafia deriva deste desenho. Os desenhos serão os anexos do depósito de modelo de utilidade no INPI (graça até 18/12/2027).</p>
+</section>
+
+<section>
   <h2>Registro público de autoria — divulgações de 19/12/2026</h2>
   <p>Para fins de prova de autoria e anterioridade, o lançamento foi divulgado publicamente em 19 de dezembro de 2026 (horário de Brasília), com registro de data e hora em cada plataforma:</p>
   <ul>

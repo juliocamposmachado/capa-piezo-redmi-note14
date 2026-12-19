@@ -39,3 +39,15 @@ Nota: a folha PVDF contínua (28–52 µm) existe no AliExpress, mas em varejo s
 - Multímetro: https://shopee.com.br/Multimetro-Digital-Profissional-Cabo-Multi-Teste-Port%C3%A1til-Com-Bipe-LWJ-303A-i.1718507174.56014184432
 
 Compras internacionais podem ter impostos estimados no checkout. Preços sem frete (vários itens com cupom de frete grátis).
+
+## Peças adicionais da Capa 2 (híbrida piezo + solar)
+
+| Peça | Loja | Preço | Link |
+|---|---|---|---|
+| Painel solar ETFE 5 V 1,3 W (102×74,9 mm, com fio) | AliExpress | **R$ 26,84** (cheio R$ 65,55) | https://pt.aliexpress.com/item/1005012283700994.html |
+| Módulo MPPT solar CN3791 (variante 6 V) | Shopee | **R$ 20,12** (de R$ 29,03) | https://shopee.com.br/M%C3%B3dulo-Carregamento-Solar-MPPT-Da-Efici%C3%AAncia-KOOL-CN3791-Para-3-7V-At%C3%A9-2A-i.191734563.54110836033 |
+| Bateria LiPo fina 3,7 V 1.000 mAh (603048) | Shopee | **R$ 153,54** no Pix | https://shopee.com.br/Novo-603048-C%C3%A9lula-De-Pol%C3%ADmero-De-Baterias-De-L%C3%ADtio-Recarreg%C3%A1veis-3.7V-1000mAh-Para-Controlador-De-Console-De-Jogos-Arma-i.1937876202.48121164899 |
+
+- **Total Capa 2 (protótipo): ≈ R$ 360,43** (base piezo R$ 159,93 + peças solares R$ 200,50)
+- A bateria é o item caro no varejo brasileiro; no AliExpress a mesma célula sai ≈ R$ 27,69, mas o anúncio testado não enviava para o Brasil. Em escala industrial, esse custo cai drasticamente.
+- Um painel ETFE de 102×74,9 mm (≈ 76 cm²) cobre a área solar do protótipo e pode ser cortado em tiras.

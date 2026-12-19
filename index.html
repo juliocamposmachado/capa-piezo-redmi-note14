@@ -247,6 +247,21 @@
 </section>
 
 <section>
+  <h2>Capa 3 — a geração que conversa com a casa (19/12/2026)</h2>
+  <p>A terceira geração fecha o ecossistema: além de colher som/movimento (piezo) e luz (solar), a Capa 3 <b>recebe energia do transmissor de cômodo do projeto irmão <a href="https://juliocamposmachado.github.io/bocal-sem-fio/">Bocal Sem Fio</a></b> — a mesma ressonância magnética de <b>6,78 MHz</b> que acende as lâmpadas da casa. Em casa, o celular carrega <b>sem fio, sem base e sem encostar em nada</b>: basta estar no cômodo.</p>
+  <img src="imagens/capa3-bobina.png" alt="Desenho da bobina receptora da Capa 3">
+  <table>
+    <tr><th>Peça</th><th>Especificação</th></tr>
+    <tr><td>Bobina receptora</td><td>Ø 60 mm, 12 espiras de fio Litz, ≈ 9 µH, Q ≈ 110 em 6,78 MHz</td></tr>
+    <tr><td>Sintonia</td><td>Capacitor 61 pF NP0 em série — ressonância exata com o transmissor</td></tr>
+    <tr><td>Retificação</td><td>Síncrona (MOSFETs), ≈ 92% de eficiência CA→CC</td></tr>
+    <tr><td>Carga</td><td>Gerenciador 5 V/9 V para o USB-C da capa; prioridade: campo do cômodo &gt; solar &gt; piezo</td></tr>
+    <tr><td>Blindagem</td><td>Ferrite fino de 0,2 mm atrás da bobina (não aquece o aparelho); capa ≈ 11 mm</td></tr>
+  </table>
+  <p><b>Potência honesta:</b> a 1 m do transmissor, <b>≈ 8–12 W</b> (carga rápida); a 2 m, <b>≈ 3–5 W</b>; na borda do cômodo (3 m), <b>≈ 0,5–1,5 W</b>. Fora de casa, solar + piezo continuam trabalhando — a Capa 3 nunca fica "morta".</p>
+  <p><b>Preço: US$ 69 / R$ 349</b> (pré-lançamento) · US$ 89 / R$ 449 (lançamento). Custo industrial ≈ US$ 23; o kit casa (transmissor do Bocal Sem Fio + Capa 3) pode ser vendido junto — os dois projetos se vendem um ao outro.</p>
+  <p>Detalhe completo: <a href="https://github.com/juliocamposmachado/capa-piezo-redmi-note14/blob/main/CAPA3.md">CAPA3.md no repositório</a>. Concebida e publicada em 19/12/2026, no mesmo registro de autoria e prazo de graça do INPI (até 18/12/2027).</p>
+
   <h2>A placa — desenho técnico completo, componente a componente</h2>
   <p>A placa principal da Capa Piezo mede <b>60 × 40 mm</b> (FR4, 2 camadas, 1,0 mm). Abaixo, o protótipo montado com cada componente numerado e explicado — desenho publicado para registro de autoria. Os arquivos de fabricação (Gerber) ficam sob guarda do autor: o desenho prova a origem sem entregar a matriz de produção.</p>
   <img src="imagens/placa-anotada.jpg" alt="Placa principal da Capa Piezo montada, com componentes numerados">

@@ -24,6 +24,9 @@
   .author b{color:var(--gold)}
   .hero{margin:26px auto;max-width:420px}
   .hero img{width:100%;border-radius:18px;border:1px solid var(--line)}
+  img{max-width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);margin:14px auto}
+  .wrap{overflow:hidden}
+  table{display:block;overflow-x:auto}
   .hero figcaption{color:var(--mut);font-size:13px;text-align:center;margin-top:8px}
   section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
   h2{font-size:22px;margin-bottom:12px;color:var(--gold)}
@@ -105,7 +108,7 @@
   <ul>
     <li><b>Filme piezoelétrico PVDF</b> em tiras (ou discos PZT, na versão econômica) — o material gerador;</li>
     <li><b>Circuito de colheita</b> (LTC3588-1 ou equivalente) com retificação por fatia — o cérebro que soma os pulsos;</li>
-    <li><b>Supercapacitor + conversor elevador</b> — o pulmão que guarda a energia e entrega 5 V ao USB-C;</li>
+    <li><b>Supercapacitor ACHATADO prismático 1,5 F / 2,7 V (21 × 14 × 2,2 mm — Rev. B)</b> — o pulmão que guarda a energia e entrega 5 V ao USB-C;</li>
     <li><b>Capa ou traseira estrutural</b> que acomode as fatias sem prejudicar antenas, câmera e carregamento sem fio;</li>
     <li><b>Validação em laboratório:</b> medição real de potência por cenário (bolso, carro, mesa com música) — o protótipo já está especificado para isso.</li>
   </ul>
@@ -162,7 +165,7 @@
     <tr><td>Kit 10 discos piezo PZT 27 mm</td><td>geração (rota econômica)</td><td class="p">R$ 12,55</td></tr>
     <tr><td>Elementos PVDF LDT0-028K × 7</td><td>geração (rota fiel ao desenho)</td><td class="p">R$ 162,26</td></tr>
     <tr><td>Módulo de colheita LTC3588-1</td><td>colheita com MPPT</td><td class="p">R$ 80,60</td></tr>
-    <tr><td>Supercapacitor 1 F 5,5 V</td><td>buffer de energia</td><td class="p">R$ 19,50</td></tr>
+    <tr><td>Supercapacitor ACHATADO prismático 1,5 F / 2,7 V (21 × 14 × 2,2 mm — Rev. B)</td><td>buffer de energia</td><td class="p">R$ 19,50</td></tr>
     <tr><td>Diodos Schottky 1N5819 (10 un)</td><td>retificação por fatia</td><td class="p">R$ 8,00</td></tr>
   </table>
   <p>Protótipo completo: <span class="total">R$ 159,93</span> na rota econômica (discos PZT) ou <span class="total">≈ R$ 309,64</span> na rota PVDF — preços reais de varejo brasileiro, levantados em 18/12/2026. Em escala industrial, com filme PVDF em rolo e circuito integrado à capa, o custo por unidade cai drasticamente. Lista completa com links no arquivo PECAS.md do repositório.</p>
@@ -262,21 +265,15 @@
   <p><b>Preço: US$ 69 / R$ 349</b> (pré-lançamento) · US$ 89 / R$ 449 (lançamento). Custo industrial ≈ US$ 23; o kit casa (transmissor do Bocal Sem Fio + Capa 3) pode ser vendido junto — os dois projetos se vendem um ao outro.</p>
   <p>Detalhe completo: <a href="https://github.com/juliocamposmachado/capa-piezo-redmi-note14/blob/main/CAPA3.md">CAPA3.md no repositório</a>. Concebida e publicada em 19/12/2026, no mesmo registro de autoria e prazo de graça do INPI (até 18/12/2027).</p>
 
-  <h2>Capa 4 Hexagonal — o favo que soma tudo (19/12/2026)</h2>
-  <p>A quarta geração aplica a <b>teoria do Multiplicador Hexagonal</b> do inventor à capa: a traseira vira um <b>favo de 30 pastilhas hexagonais piezoelétricas</b>, cada uma com seu diodo para o nó comum — as entradas V₁ do diagrama hexagonal original. Pastilhas pequenas e independentes colhem os modos de vibração de cada ponto da capa sem se cancelarem, e uma pastilha danificada tira só 1/30 da área. Um <b>multiplicador Dickson de 2 estágios</b> levanta a tensão fraca da vibração até a partida do LTC3588-1.</p>
-  <img src="imagens/desenho-capa4-hexagonal.png" alt="Desenho da Capa 4 Hexagonal com favo de piezos" style="width:100%;border-radius:12px;border:1px solid var(--line)">
-  <p><b>Todas as fontes num barramento só:</b> favo piezo + tiras solares da Capa 2 (≈1 W em sol pleno) + bobina de 6,78 MHz da Capa 3 (8–12 W a 1 m do transmissor do cômodo). Sol, vibração e campo da casa carregam <b>ao mesmo tempo</b> — nenhuma fonte espera a outra. O ganho do favo é de aproveitamento (estimativa de +20–40% sobre o filme único em vibração de caminhada, a medir no protótipo): o favo não cria energia, organiza a colheita.</p>
-  <p><b>Preço: US$ 79 / R$ 399</b> (pré-lançamento) · US$ 99 / R$ 499 (lançamento). Custo industrial ≈ US$ 26. Engenharia completa em <code>ENGENHARIA-CAPA4.md</code> no repositório; a teoria, com simulação e limites honestos, no site irmão <a href="https://juliocamposmachado.github.io/hexagonal-multiplicador/">Multiplicador Hexagonal</a>. Concebida e publicada em 19/12/2026, no mesmo registro de autoria e prazo de graça do INPI (até 18/12/2027).</p>
-
   <h2>A placa — desenho técnico completo, componente a componente</h2>
   <p>A placa principal da Capa Piezo mede <b>60 × 40 mm</b> (FR4, 2 camadas, 1,0 mm). Abaixo, o protótipo montado com cada componente numerado e explicado — desenho publicado para registro de autoria. Os arquivos de fabricação (Gerber) ficam sob guarda do autor: o desenho prova a origem sem entregar a matriz de produção.</p>
-  <img src="imagens/placa-anotada.jpg" alt="Placa principal da Capa Piezo montada, com componentes numerados">
+  <img src="imagens/placa-revb.jpg" alt="Placa principal Rev. B da Capa Piezo montada, com supercapacitor achatado e componentes numerados">
   <table>
     <tr><th>#</th><th>Componente</th><th>O que faz</th></tr>
     <tr><td><b>1</b></td><td><b>Pads P1–P7</b> (ilhas douradas)</td><td>Onde soldam as 7 fatias de filme piezoelétrico PVDF que geram tensão com som e vibração. Douradas para não oxidar dentro da capa.</td></tr>
     <tr><td><b>2</b></td><td><b>Pontes D1–D7</b> (diodos Schottky 1N5819)</td><td>Cada fatia tem sua própria ponte retificadora — o diferencial do projeto: fatias fora de fase não roubam energia uma da outra. Schottky pela queda baixa (~0,3 V).</td></tr>
     <tr><td><b>3</b></td><td><b>U1 — LTC3588-1</b></td><td>O cérebro: rastreia o ponto de máxima potência (MPPT), acumula energia e regula a saída. Sem ele, a colheita se perderia em descasamento.</td></tr>
-    <tr><td><b>4</b></td><td><b>C1 — Supercapacitor 1 F</b></td><td>O tanque: guarda a energia gota a gota (~5,4 J) até haver o suficiente para entregar carga útil ao celular.</td></tr>
+    <tr><td><b>4</b></td><td><b>C1 — Supercapacitor ACHATADO prismático 1,5 F / 2,7 V (21 × 14 × 2,2 mm — Rev. B)</b></td><td>O tanque: guarda a energia gota a gota (~5,4 J) até haver o suficiente para entregar carga útil ao celular.</td></tr>
     <tr><td><b>5</b></td><td><b>U2 — Boost MT3608</b></td><td>Eleva os 2,5–3,3 V do supercapacitor para os 5 V que o USB-C do celular exige. Só liga no limiar certo, comandado pelo U1.</td></tr>
     <tr><td><b>6</b></td><td><b>J1 — USB-C macho</b></td><td>A saída: pluga direto na porta do celular e entrega 5 V regulados.</td></tr>
     <tr><td><b>7</b></td><td><b>Barramento DC + serigrafia</b></td><td>Trilha larga que soma as 7 pontes. A serigrafia (nome, revisão, dimensões) é a impressão digital visual da placa contra cópias.</td></tr>

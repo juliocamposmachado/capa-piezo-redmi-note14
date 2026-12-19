@@ -88,3 +88,6 @@ A Capa 2 acrescenta, na mesma placa: entrada solar (4 tiras ETFE), um segundo MP
 4. **Matriz guardada:** os arquivos Gerber de fabricação não são publicados. Sem eles, copiar exige redesenhar — e o redesenho esbarra neste registro datado.
 5. **INPI:** modelo de utilidade em prazo de graça até 18/12/2027; estes desenhos serão os anexos do depósito.
 6. **Divulgação registrada:** página do projeto, vídeo, e-mails a fabricantes e publicações datadas compõem o dossiê (ver seção "Registro público de autoria" na página).
+
+## Rev. B — supercapacitor achatado (19/12/2026)
+A pedido do autor ("não tem capacitor achatado? esse capacitor enorme no meio da placa"), o C1 cilíndrico da Rev. A (1 F/3,3 V, ~12 mm de altura) foi substituído por um **supercapacitor prismático achatado de 1,5 F / 2,7 V, 21 × 14 × 2,2 mm** (formato CAP-XX DMV750 e equivalentes; amostras US$ 4,95–15). Energia armazenada ≈ 5,5 J — equivalente ao tanque original. Resultado: o componente mais alto da placa passa a ter 2,2 mm e a capa final cai de ≈ 9,7 mm para **≈ 8,3 mm** de espessura. Foto da placa Rev. B: `imagens/placa-revb.jpg` (SHA-256 `0d442a0a8369b078a09edfbdbe82b4c7c6d68aca248fed8f078336661e291311`). A Rev. A permanece documentada acima como registro; a Rev. B é a versão de produção.
